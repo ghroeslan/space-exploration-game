@@ -33,3 +33,7 @@ Open `game/index.html` in a desktop browser, or serve the `game/` folder with an
 ## License
 
 MIT — see `LICENSE`.
+
+## Support
+
+If you enjoy the game, you can support the author via [Saweria](https://saweria.co/ruslani). Thank you!
